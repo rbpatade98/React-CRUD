@@ -1,0 +1,134 @@
+/* ===== Global Reset ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #f4f6fb;
+}
+
+/* ===== Form Section ===== */
+.section-post {
+  display: flex;
+  justify-content: center;
+  padding: 30px 20px;
+}
+
+.form-container {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  max-width: 700px;
+  width: 100%;
+  background: #0000;
+  padding: 14px;
+  border-radius: 10px;
+}
+
+/* Inputs */
+.form-container input,
+.form-container textarea {
+  flex: 1;
+  height: 40px;
+  padding: 0 12px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+}
+
+/* textarea same height as input */
+.form-container textarea {
+  resize: none;
+  padding-top: 10px;
+}
+
+/* Add Button */
+.form-container button {
+  height: 40px;
+  padding: 0 18px;
+  border: none;
+  border-radius: 6px;
+  background: #22c55e;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.form-container button:hover {
+  background: #16a34a;
+}
+
+/* ===== Post Cards ===== */
+.section-post ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 18px;
+  list-style: none;
+  margin-top: 30px;
+}
+
+.section-post li {
+  width: 280px;
+  min-height: 160px;
+  background: white;
+  padding: 18px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.06);
+}
+
+/* Title */
+.section-post li p:first-child {
+  font-weight: 600;
+  font-size: 15px;
+}
+
+/* Body */
+.section-post li p:nth-child(2) {
+  font-size: 14px;
+  color: #555;
+}
+
+/* Buttons */
+.button-group {
+  display: flex;
+  gap: 8px;
+}
+
+.button-group button {
+  flex: 1;
+  height: 35px;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.button-group button:first-child {
+  background: #3b82f6;
+}
+
+.button-group button:last-child {
+  background: #ef4444;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 600px) {
+  .form-container {
+    flex-direction: column;
+  }
+
+  .form-container input,
+  .form-container textarea,
+  .form-container button {
+    width: 100%;
+  }
+}
